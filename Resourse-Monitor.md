@@ -1,2 +1,0 @@
-# Borrador del proyecto
-

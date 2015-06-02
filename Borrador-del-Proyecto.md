@@ -1,0 +1,1 @@
+Inicialmente fue creado un borrador en el cual se define de que se tratará el proyecto.
